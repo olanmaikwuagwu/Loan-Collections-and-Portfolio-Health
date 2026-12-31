@@ -50,7 +50,6 @@ Excel and Power Query (cleaning), Power BI (modelling and visualisation).
 
 ├── Methodology
 
-└── docs/        methodology and data dictionary
 
 ## Data
 
