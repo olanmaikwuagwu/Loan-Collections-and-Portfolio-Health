@@ -9,25 +9,15 @@ A Power BI project that tracks disbursement, collection performance and credit r
 
 ## Headline metrics
 <img width="445" height="455" alt="image" src="https://github.com/user-attachments/assets/9587a24d-4c45-4b3b-915b-29224332842f" />
-Metric	Value
-Total disbursed	₦1.60bn (7,651 loans)
-Outstanding portfolio (excl. written off)	₦485.87M
-Active loans	2,792
-Average loan size	₦208,784
-Collection efficiency	92% (target 95%)
-PAR30	9.3%
-NPL ratio (PAR90)	4.5%
-Overdue amount	₦110.50M
-Write-off rate	2.4%
-First-payment default	10.3%
 
 ## Dashboard
 
 <img width="4012" height="2300" alt="Loan collection real1_page-0001 (1)" src="https://github.com/user-attachments/assets/d755737c-64fd-469e-84a6-5f4fc9c2d85a" />
+<img width="3075" height="1763" alt="Loan collection real1_page-0002" src="https://github.com/user-attachments/assets/5ea014be-2314-4e59-9bae-bd2d0c0b4758" />
 
 The dashboard also has Borrowers, Repayment Trends and Branch Performance pages. Year, Branch and Product filters are available.
 
-Key findings
+## Key findings
 Collections are below target. Efficiency is 92% against 95%, and only three months from February 2025 to October 2026 beat the target (February 2025, July 2025 and May 2026).
 Lending has grown sharply. Monthly disbursement rose from under ₦10M in January 2025 to a peak of about ₦180M in September 2026. New loans can make risk ratios look lower, so newer cohorts need monitoring.
 Most of the book is current. About ₦387M (80%) is current, while ₦45M is more than 30 days late, including ₦22M over 90 days.
