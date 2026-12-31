@@ -18,7 +18,7 @@ A Power BI project that tracks disbursement, collection performance and credit r
 The dashboard also has Borrowers, Repayment Trends and Branch Performance pages. Year, Branch and Product filters are available.
 
 ## Key findings
--- Collections are below target. Efficiency is 92% against 95%, and only three months from February 2025 to October 2026 beat the target (February 2025, July 2025 and May 2026).
+- Collections are below target. Efficiency is 92% against 95%, and only three months from February 2025 to October 2026 beat the target (February 2025, July 2025 and May 2026).
 -- Lending has grown sharply. Monthly disbursement rose from under ₦10M in January 2025 to a peak of about ₦180M in September 2026. New loans can make risk ratios look lower, so newer cohorts need monitoring.
 -- Most of the book is current. About ₦387M (80%) is current, while ₦45M is more than 30 days late, including ₦22M over 90 days.
 -- Abeokuta carries the highest risk. Its PAR30 is 17.8%, almost twice the portfolio's 9.3%. Lekki (12.6%) and Port Harcourt (12.1%) follow.
