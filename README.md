@@ -8,6 +8,7 @@ A Power BI project that tracks disbursement, collection performance and credit r
 4. Which accounts should be chased first?
 
 ## Headline metrics
+<img width="445" height="455" alt="image" src="https://github.com/user-attachments/assets/9587a24d-4c45-4b3b-915b-29224332842f" />
 Metric	Value
 Total disbursed	₦1.60bn (7,651 loans)
 Outstanding portfolio (excl. written off)	₦485.87M
