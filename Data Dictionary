@@ -1,0 +1,14 @@
+# Data Dictionary
+
+Fields reflected in the dashboard. 
+
+| Field | Description |
+
+| LoanID | Unique loan identifier |
+| BranchName | Branch responsible for the loan |
+| DaysPastDue | Days a loan is overdue |
+| Overdue | Unpaid amount already due |
+| Product | SME Working Capital, Personal, Merchant, Salary Advance, Emergency |
+| Channel | Mobile App, Agent or Branch |
+| Risk grade | Borrower grade, A to E |
+| Collection agent | Agent code, e.g. AG02 |
