@@ -23,9 +23,7 @@ First-payment default	10.3%
 
 ## Dashboard
 
-"C:\Users\Hp\Downloads\Loan collection real1_page-0001 (1).png"
-
-
+<img width="4012" height="2300" alt="Loan collection real1_page-0001 (1)" src="https://github.com/user-attachments/assets/d755737c-64fd-469e-84a6-5f4fc9c2d85a" />
 
 The dashboard also has Borrowers, Repayment Trends and Branch Performance pages. Year, Branch and Product filters are available.
 
