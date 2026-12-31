@@ -13,3 +13,7 @@
 - Write-off rate	        Written-off amount as a share of all principal disbursed
 - First-payment default	  Share of loans that missed the first instalment
 - Average loan size	      Total disbursed ÷ number of loans
+
+## Delinquency buckets
+
+Current, 1–30, 31–60, 61–90 and 90+ days past due.
