@@ -19,19 +19,19 @@ The dashboard also has Borrowers, Repayment Trends and Branch Performance pages.
 
 ## Key findings
 - Collections are below target. Efficiency is 92% against 95%, and only three months from February 2025 to October 2026 beat the target (February 2025, July 2025 and May 2026).
--- Lending has grown sharply. Monthly disbursement rose from under ₦10M in January 2025 to a peak of about ₦180M in September 2026. New loans can make risk ratios look lower, so newer cohorts need monitoring.
--- Most of the book is current. About ₦387M (80%) is current, while ₦45M is more than 30 days late, including ₦22M over 90 days.
--- Abeokuta carries the highest risk. Its PAR30 is 17.8%, almost twice the portfolio's 9.3%. Lekki (12.6%) and Port Harcourt (12.1%) follow.
--- Risk grade separates borrowers well. PAR30 rises steadily from grade A to E, reaching roughly 20% for D and over 25% for E.
--- Early default is high. 10.3% of loans missed the first instalment.
--- Mobile App is the main channel. It accounts for ₦885M (about 55%) of disbursement, followed by Agent (₦513M) and Branch (₦199M).
+- Lending has grown sharply. Monthly disbursement rose from under ₦10M in January 2025 to a peak of about ₦180M in September 2026. New loans can make risk ratios look lower, so newer cohorts need monitoring.
+- Most of the book is current. About ₦387M (80%) is current, while ₦45M is more than 30 days late, including ₦22M over 90 days.
+- Abeokuta carries the highest risk. Its PAR30 is 17.8%, almost twice the portfolio's 9.3%. Lekki (12.6%) and Port Harcourt (12.1%) follow.
+- Risk grade separates borrowers well. PAR30 rises steadily from grade A to E, reaching roughly 20% for D and over 25% for E.
+- Early default is high. 10.3% of loans missed the first instalment.
+- Mobile App is the main channel. It accounts for ₦885M (about 55%) of disbursement, followed by Agent (₦513M) and Branch (₦199M).
 
 ## Recommendations
--- Prioritise recovery in Abeokuta, Lekki and Port Harcourt.
--- Tighten approval terms or limits for grade D and E borrowers.
--- Review affordability and verification checks to reduce first-payment default.
--- Follow up accounts early, before they pass 30 days late.
--- Track collection efficiency monthly by branch and agent against the 95% target.
+- Prioritise recovery in Abeokuta, Lekki and Port Harcourt.
+- Tighten approval terms or limits for grade D and E borrowers.
+- Review affordability and verification checks to reduce first-payment default.
+- Follow up accounts early, before they pass 30 days late.
+- Track collection efficiency monthly by branch and agent against the 95% target.
 
 ## Tools
 
