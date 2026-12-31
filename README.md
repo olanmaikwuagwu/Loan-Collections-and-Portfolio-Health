@@ -40,11 +40,15 @@ Excel and Power Query (cleaning), Power BI (modelling and visualisation).
 ## Repository structure
 ├── README.md
 
-├── dashboard/   .pbix file
+├── Loan collection dashboard   .pbix file
 
-├── data/        sample or anonymised data
+├── Loan collection dashboard.pdf 
 
-├── images/      dashboard screenshots
+├── Loan collections dataset.zip
+
+├── Data Dictionary
+
+├── Methodology
 
 └── docs/        methodology and data dictionary
 
