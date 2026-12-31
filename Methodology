@@ -6,3 +6,10 @@
 
 ## Metric definitions
 
+- Collection efficiency  	Amount collected ÷ amount due
+- PAR30	                  Share of outstanding portfolio more than 30 days late
+NPL ratio (PAR90)	Share of outstanding portfolio more than 90 days past due
+Overdue amount	Unpaid amount on instalments already due
+Write-off rate	Written-off amount as a share of all principal disbursed
+First-payment default	Share of loans that missed the first instalment
+Average loan size	Total disbursed ÷ number of loans
