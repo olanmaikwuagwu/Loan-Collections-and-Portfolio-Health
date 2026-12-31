@@ -39,8 +39,11 @@ Excel and Power Query (cleaning), Power BI (modelling and visualisation).
 
 ## Repository structure
 ├── README.md
+
 ├── dashboard/   .pbix file
+
 ├── data/        sample or anonymised data
+
 ├── images/      dashboard screenshots
 └── docs/        methodology and data dictionary
 
