@@ -2,10 +2,10 @@
 A Power BI project that tracks disbursement, collection performance and credit risk across 12 branches.
 
 ## Business questions
-How large is the portfolio, and how fast is it growing?
-Is collection efficiency meeting the 95% target?
-How much of the book is at risk, and where?
-Which accounts should be chased first?
+1. How large is the portfolio, and how fast is it growing?
+2. Is collection efficiency meeting the 95% target?
+3. How much of the book is at risk, and where?
+4. Which accounts should be chased first?
 
 ## Headline metrics
 Metric	Value
