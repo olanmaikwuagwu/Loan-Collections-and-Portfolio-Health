@@ -1,5 +1,5 @@
 # Loan-Collections-and-Portfolio-Health
-A Power BI project that tracks disbursement, collection performance and credit risk across 12 branches.
+A Power BI project that tracks disbursement, collection performance and credit risk across 12 branches of a microfinance outfit.
 
 ## Business questions
 1. How large is the portfolio, and how fast is it growing?
